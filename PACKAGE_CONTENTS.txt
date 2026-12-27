@@ -1,0 +1,25 @@
+COMPLETE AI MACHINE NOISE MONITOR PACKAGE
+
+1. COMPLETE_HARDWARE_DOCUMENTATION/
+   - bill of materials
+   - electrical connection and routing tables
+   - assembly and bring-up procedure
+   - software modules and data dictionary
+   - troubleshooting
+   - physical test and evidence checklist
+
+2. AI_Noise_Monitor_Software/
+   - desktop dashboard, simulator, CSV replay
+   - starter Decision Tree model and sample illustrative data
+
+3. AI_Noise_Monitor_Physical_Validation_Kit/
+   - Arduino feature acquisition sketch
+   - Python serial data collector
+   - session-grouped physical-data ML trainer/evaluator
+   - physical validation protocol
+
+4. AI_Noise_Monitor_RealData_Upgrade/
+   - DCASE/MIMII public WAV dataset evaluation pipeline
+   - download and licensing instructions
+
+The package is a build-ready/physically-testable project handoff. It does not claim that a physical prototype has already been assembled or tested. See the evidence checklist for genuine photos and measurements to collect.
